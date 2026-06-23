@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Learning Platform</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    transition:0.3s;
+}
+
+.dark{
+    background:#1e1e1e;
+    color:white;
+}
+
+header{
+    background:#0077cc;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+.controls{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+input{
+    flex:1;
+    padding:10px;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.theme-btn{
+    background:black;
+    color:white;
+}
+
+.course-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.course{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 0 5px gray;
+}
+
+.dark .course{
+    background:#333;
+}
+
+.course img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.enroll-btn{
+    background:green;
+    color:white;
+    width:100%;
+    margin-top:10px;
+}
+
+.progress{
+    width:100%;
+    background:#ddd;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+.progress-bar{
+    width:0%;
+    height:15px;
+    background:green;
+    border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>E-Learning Platform</h1>
+</header>
+
+<div class="container">
+
+<div class="controls">
+<input type="text" id="search" placeholder="Search Course">
+<button class="theme-btn" onclick="toggleTheme()">Theme</button>
+</div>
+
+<div class="course-grid" id="courseGrid">
+
+
+<div class="course">
+    <img src=C:\Users\Administrator\Downloads\java.png>
+
+    <h2>Java Programming</h2>
+
+    <p><b>Course Description:</b><br>
+    Learn Java from basic to advanced level.
+    </p>
+
+    <h3>Topics Covered</h3>
+    <ul>
+        <li>Introduction to Java</li>
+        <li>Java Installation</li>
+        <li>Variables and Data Types</li>
+        <li>Operators</li>
+        <li>Conditional Statements</li>
+        <li>Loops</li>
+        <li>Arrays</li>
+        <li>Methods</li>
+        <li>Object-Oriented Programming</li>
+        <li>Inheritance</li>
+        <li>Polymorphism</li>
+        <li>Abstraction</li>
+        <li>Interfaces</li>
+        <li>Exception Handling</li>
+        <li>Collections Framework</li>
+        <li>File Handling</li>
+        <li>JDBC</li>
+        <li>Multithreading</li>
+        <li>Swing GUI</li>
+        <li>Mini Projects</li>
+    </ul>
+
+    <h3>Learning Videos</h3>
+
+    <a href="https://www.youtube.com/watch?v=eIrMbAQSU34"
+       target="_blank">
+       Java Tutorial for Beginners
+    </a>
+
+    <br><br>
+
+    <a href="https://www.youtube.com/watch?v=BGTx91t8q50"
+       target="_blank">
+       Complete Java Course
+    </a>
+
+    <br><br>
+
+    <button class="enroll-btn"
+            onclick="enroll(this)">
+            Enroll Now
+    </button>
+
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
+</div>
+
+
+<div class="course">
+
+<img src=C:\Users\Administrator\Downloads\htmlcss.png>
+
+<h2>HTML & CSS</h2>
+
+<p>
+Learn how to create professional and responsive websites using HTML and CSS.
+</p>
+
+<h3>HTML Topics</h3>
+<ul>
+<li>Introduction to HTML</li>
+<li>HTML Document Structure</li>
+<li>Headings and Paragraphs</li>
+<li>Text Formatting</li>
+<li>Lists</li>
+<li>Links and Navigation</li>
+<li>Images</li>
+<li>Tables</li>
+<li>Forms</li>
+<li>Input Types</li>
+<li>Audio and Video</li>
+<li>Semantic Tags</li>
+</ul>
+
+<h3>CSS Topics</h3>
+<ul>
+<li>Introduction to CSS</li>
+<li>Selectors</li>
+<li>Colors and Backgrounds</li>
+<li>Fonts and Text Styling</li>
+<li>Box Model</li>
+<li>Borders and Shadows</li>
+<li>Flexbox</li>
+<li>CSS Grid</li>
+<li>Animations</li>
+<li>Transitions</li>
+<li>Responsive Design</li>
+<li>Media Queries</li>
+</ul>
+
+<h3>Video Tutorials</h3>
+
+<a href="https://www.youtube.com/watch?v=qz0aGYrrlhU"
+target="_blank">
+HTML Full Course for Beginners
+</a>
+
+<br><br>
+
+<a href="https://www.youtube.com/watch?v=1Rs2ND1ryYc"
+target="_blank">
+CSS Full Course
+</a>
+
+<br><br>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+target="_blank">
+HTML Documentation
+</a>
+
+<br><br>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"
+target="_blank">
+CSS Documentation
+</a>
+
+<br><br>
+
+<button class="enroll-btn" onclick="enroll(this)">
+Enroll Now
+</button>
+
+<div class="progress">
+<div class="progress-bar"></div>
+</div>
+
+</div>
+
+<div class="course">
+
+<img src=C:\Users\Administrator\Downloads\js.jpg>
+
+<h2>JavaScript Programming</h2>
+
+<p>
+Learn JavaScript from beginner to advanced level and build interactive websites.
+</p>
+
+<h3>JavaScript Topics</h3>
+<ul>
+<li>Introduction to JavaScript</li>
+<li>Variables and Data Types</li>
+<li>Operators</li>
+<li>Conditional Statements</li>
+<li>Loops</li>
+<li>Functions</li>
+<li>Arrays</li>
+<li>Objects</li>
+<li>Strings</li>
+<li>DOM Manipulation</li>
+<li>Events</li>
+<li>Form Validation</li>
+<li>ES6 Features</li>
+<li>Arrow Functions</li>
+<li>Promises</li>
+<li>Async/Await</li>
+<li>Fetch API</li>
+<li>JSON</li>
+<li>Local Storage</li>
+<li>Mini Projects</li>
+</ul>
+
+<h3>Video Tutorials</h3>
+
+<a href="https://www.youtube.com/watch?v=W6NZfCO5SIk"
+target="_blank">
+JavaScript Tutorial for Beginners
+</a>
+
+<br><br>
+
+<a href="https://www.youtube.com/watch?v=PkZNo7MFNFg"
+target="_blank">
+Complete JavaScript Course
+</a>
+
+<br><br>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+target="_blank">
+JavaScript Documentation
+</a>
+
+<br><br>
+
+<button class="enroll-btn" onclick="enroll(this)">
+Enroll Now
+</button>
+
+<div class="progress">
+<div class="progress-bar"></div>
+</div>
+
+</div>
+
+<div class="course">
+
+<img src=C:\Users\Administrator\Downloads\py.png>
+
+<h2>Python Programming</h2>
+
+<p>
+Learn Python from beginner to advanced level and build real-world applications.
+</p>
+
+<h3>Python Topics</h3>
+<ul>
+<li>Introduction to Python</li>
+<li>Python Installation</li>
+<li>Variables and Data Types</li>
+<li>Input and Output</li>
+<li>Operators</li>
+<li>Conditional Statements</li>
+<li>Loops</li>
+<li>Functions</li>
+<li>Strings</li>
+<li>Lists</li>
+<li>Tuples</li>
+<li>Dictionaries</li>
+<li>Sets</li>
+<li>Modules and Packages</li>
+<li>File Handling</li>
+<li>Exception Handling</li>
+<li>Object-Oriented Programming</li>
+<li>NumPy Basics</li>
+<li>Pandas Basics</li>
+<li>Mini Projects</li>
+</ul>
+
+<h3>Video Tutorials</h3>
+
+<a href="https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+target="_blank">
+Python Tutorial for Beginners
+</a>
+
+<br><br>
+
+<a href="https://www.youtube.com/watch?v=rfscVS0vtbw"
+target="_blank">
+Complete Python Course
+</a>
+
+<br><br>
+
+<a href="https://docs.python.org/3/"
+target="_blank">
+Official Python Documentation
+</a>
+
+<br><br>
+
+<button class="enroll-btn" onclick="enroll(this)">
+Enroll Now
+</button>
+
+<div class="progress">
+<div class="progress-bar"></div>
+</div>
+
+</div>
+
+</div>
+</div>
+
+<script>
+function toggleTheme(){
+document.body.classList.toggle("dark");
+}
+
+function enroll(btn){
+alert("Enrollment Successful!");
+
+btn.innerText="Enrolled";
+btn.disabled=true;
+
+let progress=btn.parentElement.querySelector(".progress-bar");
+progress.style.width="100%";
+}
+
+document.getElementById("search").addEventListener("keyup", function(){
+let value=this.value.toLowerCase();
+let courses=document.querySelectorAll(".course");
+
+courses.forEach(course=>{
+let text=course.innerText.toLowerCase();
+course.style.display=text.includes(value) ? "block" : "none";
+});
+});
+</script>
+
+</body>
+</html>
